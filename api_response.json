@@ -1,0 +1,31 @@
+﻿{
+    "id":  12,
+    "highwayName":  "test",
+    "contractor":  "test",
+    "supervisorUnit":  "test",
+    "contractNo":  "001",
+    "reportNo":  "001",
+    "subgradeType":  1,
+    "projectName":  "test",
+    "constructionTime":  "2026-06-05T10:00:00",
+    "pilePosition":  "K0+000",
+    "inspectionTime":  "2026-06-05T10:00:00",
+    "supervisorOpinion":  1,
+    "supervisorOpinionText":  null,
+    "professionalSupervisor":  null,
+    "approvalDate":  null,
+    "creationTime":  "0001-01-01T00:00:00",
+    "inspectionItems":  [
+                            {
+                                "id":  1,
+                                "sortOrder":  1,
+                                "category":  "test",
+                                "itemName":  "test item",
+                                "requirement":  null,
+                                "checkResult":  null,
+                                "attachmentCode":  null,
+                                "remark":  null,
+                                "isRequired":  true
+                            }
+                        ]
+}
